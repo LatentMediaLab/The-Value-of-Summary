@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>省略された文章</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <section id="home" class="screen active">
+            <h1>資料を選択してください(矢印:選択 Enter:決定)</h1>
+            <div id="materials"></div>
+        </section>
+
+        <section id="input-screen" class="screen">
+            <h1>あなたが資料を理解したと言えるように要約してください</h1>
+            <textarea id="visitor" placeholder="ここに要約を入力してください"></textarea>
+            <p>入力後、空行でEnterを押してください。(Tab : 選択画面に戻る)</p>
+        </section>
+
+        <section id="result-screen" class="screen">
+            <div id="result"></div>
+            <p id="count"></p>
+            <p id="hint" class="hint">Enterで最初に戻る</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
